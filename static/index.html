@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<title>קאזה · Kaza</title>
+<title>Kaza</title>
 <link rel="icon" href="logo.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="manifest" href="manifest.webmanifest">
@@ -11,7 +11,7 @@
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
-<meta name="apple-mobile-web-app-title" content="קאזה">
+<meta name="apple-mobile-web-app-title" content="Kaza">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -549,11 +549,11 @@
 <div class="modal-back" id="welcomeBack">
   <div class="modal" role="dialog" aria-modal="true" aria-labelledby="welcomeTitle" style="max-width:400px; text-align:center">
     <div style="font-size:40px; margin-bottom:4px" aria-hidden="true">🎉</div>
-    <h2 id="welcomeTitle" style="margin:0 0 4px; font-size:20px" data-en="Welcome to Kaza!">ברוכים הבאים לקאזה!</h2>
+    <h2 id="welcomeTitle" style="margin:0 0 4px; font-size:20px" data-en="Welcome to Kaza!">ברוכים הבאים ל-Kaza!</h2>
     <div class="msg" style="color:var(--muted); font-size:14px; margin-bottom:16px" data-en="Your home is ready — three quick things to get going:">הדירה שלך מוכנה — שלושה דברים קצרים כדי להתחיל:</div>
     <div style="text-align:start; display:flex; flex-direction:column; gap:13px; margin-bottom:20px">
       <div class="welcome-step"><span class="welcome-num" aria-hidden="true">1</span><span data-en="Invite your roommates — send the link, they sign up and they're in.">הזמינו את השותפים — שלחו את הקישור, הם נרשמים ונכנסים.</span></div>
-      <div class="welcome-step"><span class="welcome-num" aria-hidden="true">2</span><span data-en="Add your first expense — groceries, a bill, anything. Kaza splits it automatically.">הוסיפו הוצאה ראשונה — קניות, חשבון, מה שבא. קאזה מחלקת אוטומטית.</span></div>
+      <div class="welcome-step"><span class="welcome-num" aria-hidden="true">2</span><span data-en="Add your first expense — groceries, a bill, anything. Kaza splits it automatically.">הוסיפו הוצאה ראשונה — קניות, חשבון, מה שבא. Kaza מחלקת אוטומטית.</span></div>
       <div class="welcome-step"><span class="welcome-num" aria-hidden="true">3</span><span data-en="See who owes whom — the dashboard always shows the balance.">ראו מי חייב למי — הדשבורד תמיד מציג את המאזן.</span></div>
     </div>
     <div class="modal-actions" style="flex-direction:column; gap:8px">
@@ -565,7 +565,7 @@
 <div class="modal-back" id="installBack">
   <div class="modal" role="dialog" aria-modal="true" aria-labelledby="installTitle" style="max-width:380px; text-align:center">
     <div style="font-size:38px; margin-bottom:4px" aria-hidden="true">📲</div>
-    <h2 id="installTitle" style="margin:0 0 10px; font-size:19px" data-en="Add Kaza to your home screen">הוספת קאזה למסך הבית</h2>
+    <h2 id="installTitle" style="margin:0 0 10px; font-size:19px" data-en="Add Kaza to your home screen">הוספת Kaza למסך הבית</h2>
     <div id="installSteps"></div>
     <div class="modal-actions" style="margin-top:18px">
       <button class="btn" id="installClose" onclick="closeInstall()" style="width:100%" data-en="Got it">הבנתי</button>
@@ -580,7 +580,7 @@
   <div class="center-wrap">
     <div class="auth-card">
       <div class="logo-dot">
-        <svg viewBox="0 0 128 128" role="img" aria-label="קאזה" data-en-aria="Kaza">
+        <svg viewBox="0 0 128 128" role="img" aria-label="Kaza" data-en-aria="Kaza">
           <defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1">
             <stop offset="0" stop-color="#2a78d6"/><stop offset="1" stop-color="#4a3aa7"/></linearGradient></defs>
           <rect width="128" height="128" rx="30" fill="url(#lg)"/>
@@ -589,14 +589,14 @@
           </g>
         </svg>
       </div>
-      <h1 data-en="Kaza">קאזה</h1>
+      <h1 data-en="Kaza">Kaza</h1>
       <div class="tagline" data-en="Your shared home, organized — budget, groceries, bills &amp; chores">הבית המשותף שלכם, מסודר — תקציב, קניות, חשבונות ומטלות</div>
       <div style="text-align:center; margin-top:4px">
         <button type="button" id="authLangLink" onclick="toggleLang()"
           style="background:none; border:none; color:var(--muted); cursor:pointer; font-size:13px; text-decoration:underline">English</button>
       </div>
       <div class="pitch">
-        <div class="pitch-row"><span class="ic" aria-hidden="true">💸</span><span data-en="Split any expense — Kaza works out who owes whom, and the fewest transfers to settle it.">מפצלים כל הוצאה — קאזה מחשבת מי חייב למי, ואיך לסגור בהכי מעט העברות.</span></div>
+        <div class="pitch-row"><span class="ic" aria-hidden="true">💸</span><span data-en="Split any expense — Kaza works out who owes whom, and the fewest transfers to settle it.">מפצלים כל הוצאה — Kaza מחשבת מי חייב למי, ואיך לסגור בהכי מעט העברות.</span></div>
         <div class="pitch-row"><span class="ic" aria-hidden="true">🛒</span><span data-en="A shared shopping list. Tick items off and they become a split expense.">רשימת קניות משותפת. מסמנים מה נקנה — וזה הופך להוצאה מחולקת.</span></div>
         <div class="pitch-row"><span class="ic" aria-hidden="true">🧾</span><span data-en="Recurring bills with reminders, and chores that rotate on their own.">חשבונות קבועים עם תזכורות, ומטלות שמתחלפות לבד.</span></div>
         <div class="pitch-row"><span class="ic" aria-hidden="true">🔒</span><span data-en="Plus a private budget only you can see.">ובנוסף — תקציב אישי שרק אתם רואים.</span></div>
@@ -1786,7 +1786,7 @@ function inviteLink(){
   return location.origin + "/?join=" + (S?.household?.invite_code || "");
 }
 function shareWhatsApp(){
-  const msg = t(`הצטרפו לדירה שלנו ב״קאזה״ 🏠\nנרשמים דרך הקישור וזהו:\n${inviteLink()}`,
+  const msg = t(`הצטרפו לדירה שלנו ב-Kaza 🏠\nנרשמים דרך הקישור וזהו:\n${inviteLink()}`,
                 `Join our home on Kaza 🏠\nSign up through this link and you're in:\n${inviteLink()}`);
   window.open("https://wa.me/?text=" + encodeURIComponent(msg), "_blank", "noopener");
 }
@@ -2152,10 +2152,10 @@ async function installApp(){
   document.getElementById("installSteps").innerHTML = iOS
     ? `<ol class="install-steps"><li>${t("לוחצים על כפתור השיתוף בסרגל התחתון", "Tap the Share button in the bottom bar")} <span aria-hidden="true">⬆️</span></li>
        <li>${t("בוחרים ״הוספה למסך הבית״", "Choose ״Add to Home Screen״")}</li>
-       <li>${t("מאשרים — וקאזה על המסך שלכם 🎉", "Confirm — and Kaza is on your screen 🎉")}</li></ol>`
+       <li>${t("מאשרים — ו-Kaza על המסך שלכם 🎉", "Confirm — and Kaza is on your screen 🎉")}</li></ol>`
     : `<ol class="install-steps"><li>${t("פותחים את תפריט הדפדפן", "Open the browser menu")} <span aria-hidden="true">⋮</span></li>
        <li>${t("בוחרים ״התקנת אפליקציה״ או ״הוספה למסך הבית״", "Choose ״Install app״ or ״Add to Home Screen״")}</li>
-       <li>${t("מאשרים — וקאזה על המסך שלכם 🎉", "Confirm — and Kaza is on your screen 🎉")}</li></ol>`;
+       <li>${t("מאשרים — ו-Kaza על המסך שלכם 🎉", "Confirm — and Kaza is on your screen 🎉")}</li></ol>`;
   const back = document.getElementById("installBack");
   back.classList.add("open");
   back._onKey = e => { if(e.key === "Escape") closeInstall(); };
@@ -2182,7 +2182,7 @@ const JOIN_CODE = PARAMS.get("join");
 if(RESET_TOKEN) showScreen("reset");
 else boot();
 
-// רישום ה-service worker → הופך את קאזה לאפליקציה שניתן להתקין ולהריץ אופליין
+// רישום ה-service worker → הופך את Kaza לאפליקציה שניתן להתקין ולהריץ אופליין
 if("serviceWorker" in navigator){
   window.addEventListener("load", () => navigator.serviceWorker.register("/sw.js").catch(()=>{}));
 }

@@ -64,7 +64,7 @@ def main() -> None:
         print("─" * W)
 
     print("═" * W)
-    print("  📊  דוח שימוש — קאזה")
+    print("  📊  דוח שימוש — Kaza")
     print(f"  {datetime.now():%Y-%m-%d %H:%M}")
     print("═" * W)
 

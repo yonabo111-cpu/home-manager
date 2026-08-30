@@ -35,11 +35,11 @@ def _email_body(name: str, link: str) -> str:
     """Compose the plain-text reset email."""
     return (
         f"היי {name},\n\n"
-        "קיבלנו בקשה לאיפוס הסיסמה שלך בקאזה. "
+        "קיבלנו בקשה לאיפוס הסיסמה שלך ב-Kaza. "
         "אפשר לבחור סיסמה חדשה דרך הקישור הבא (תקף לשעה):\n\n"
         f"{link}\n\n"
         "אם לא ביקשת לאפס סיסמה, אפשר להתעלם מהמייל הזה — שום דבר לא ישתנה.\n\n"
-        "צוות קאזה"
+        "צוות Kaza"
     )
 
 
@@ -56,7 +56,7 @@ def request_password_reset(email: str) -> None:
     expires_at = (datetime.utcnow() + _TOKEN_TTL).strftime(_TIME_FMT)
     resets_repo.delete_for_user(user["id"])  # keep only the newest token
     resets_repo.create(user["id"], _hash_token(token), expires_at)
-    send_email(email, "איפוס סיסמה — קאזה", _email_body(user["name"], _reset_link(token)))
+    send_email(email, "איפוס סיסמה — Kaza", _email_body(user["name"], _reset_link(token)))
 
 
 def perform_password_reset(token: str, new_password: str) -> str | None:

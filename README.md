@@ -2,7 +2,7 @@
 
 <img src="static/logo.svg" alt="Kaza logo" width="96">
 
-# Kaza · קאזה
+# Kaza
 
 **Like _casa_, but with roommates.**
 A household-management web app: shared expenses with automatic settle-up, a
